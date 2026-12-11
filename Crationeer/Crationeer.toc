@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Crationeer for WoW Forever
+## IconTexture: Interface\AddOns\Crationeer\Icon.tga
+## Version: 0.1.0-beta.1
+## Notes: Live auction buyout totals for crate tooltips.
+Bundles.lua
+Crationeer.lua
