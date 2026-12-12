@@ -4,6 +4,8 @@ Crationeer adds live auction house buyout totals to supported crate tooltips. Ea
 
 **Pinned beta release** · [Download 0.1.0-beta.1](./Crationeer-0.1.0-beta.1.zip) · Git tag `v0.1.0-beta.1`
 
+[CurseForge author dashboard](https://authors.curseforge.com/#/projects/1868617/files)
+
 ## Install
 
 Extract the ZIP into `World of Warcraft/_forever_/Interface/AddOns/`. The manifest should be at `AddOns/Crationeer/Crationeer.toc`. Launch WoW Forever, or type `/reload` if the game is open.
